@@ -104,25 +104,28 @@ Published request limits.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://dock.tech/)
+- [Documentation](https://developers.dock.tech/)
+- [API reference](https://developers.dock.tech/)
 - [Support](https://dock.tech/sac/)
 - [Blog](https://dock.tech/fluid/)
 - [Privacy policy](https://dock.tech/privacidade/politica-de-privacidade/)
 - [GitHub](https://github.com/dock-tech)
+- [Status](https://status.dock.tech/)
 
 ## API Evangelist rating
 
-**Kin Score 13.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 12.1** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 2.6 |
-| Developer ergonomics | 11.9 |
-| Access clarity | 18.4 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 19.1 |
 
-**Agent readiness 5.4** — agent-aware
+**Agent readiness 23.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -130,7 +133,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | — |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
@@ -141,12 +144,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 17.9** — Payments
+**Regulatory alignment 12.5** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/dock/](https://apis.io/providers/dock/).
 
